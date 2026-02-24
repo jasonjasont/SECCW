@@ -1,0 +1,11 @@
+{
+  "type": "SecCW-PostQuantum-PublicKey",
+  "version": "1.0",
+  "kyber_public": "71c2bbf422d584cc3dc8421d938c3b0b9440667a7dd4497947ff9bd31aaa4438",
+  "dilithium_public": "8e7df9b966ca1a81db50c27545dd97af3aab6d9fe5f8948e350a53176ffdbf30",
+  "algorithms": {
+    "kem": "Kyber-1024",
+    "signature": "Dilithium-5",
+    "cipher": "ChaCha20-Poly1305"
+  }
+}
